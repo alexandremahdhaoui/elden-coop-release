@@ -4,9 +4,35 @@ Elden Coop lets friends play Elden Ring together in one shared world. The newest
 
 The host is the player who owns the world. A guest is a player who joins the host's world. The party is every player in that world. A session is the time the party plays together.
 
+## v0.0.32
+
+November 28, 2026.
+
+This update fixes boss fights in which each player fought a separate copy of the boss, and gives a gathered material to every player in the party.
+
+### New features
+
+- Added shared materials. When a player gathers a material, such as a plant or an ore in a mine, every player in the party gets that material. The spot of that material is then empty for every player until the party rests at a grace. A material that never comes back, such as a Smithing Stone, goes to each player once.
+- Added a party message when a guest loses the connection and joins again. The party message names that guest.
+
+### Changes
+
+- Changed the Boss health setting. A change of the setting during a boss fight now applies when that fight ends.
+
+### Bug fixes
+
+- Fixed a bug where the host and a guest each fought a separate copy of the same boss. Now the party fights one boss.
+- Fixed a bug where a boss came back at full health after a player died, used GO TO or walked through the fog. Now the boss keeps the damage from every player in the party.
+- Fixed a bug where a friend on Torrent flickered between two places. Now the friend on Torrent appears in one place.
+- Fixed a bug where the lost runes of a player stayed invisible after the player stood up with no loading screen. Now the player sees the lost runes right after the player stands up.
+
+### Known issues
+
+- A lift sometimes does not move for a guest who stands on the lift at the top.
+
 ## v0.0.31
 
-November 27, 2026. All players must update.
+November 27, 2026.
 
 This update removes an item from the world of every player when one player picks that item up, fixes a fall through the floor after GO TO, and stops Melina from offering the trip to Roundtable Hold after each join.
 
@@ -35,7 +61,7 @@ This update removes an item from the world of every player when one player picks
 
 ## v0.0.30
 
-November 26, 2026. All players must update.
+November 26, 2026.
 
 This update changes how a guest joins the host again after a lost connection.
 
@@ -54,7 +80,7 @@ This update changes how a guest joins the host again after a lost connection.
 
 ## v0.0.29
 
-November 25, 2026. All players must update.
+November 25, 2026.
 
 This update fixes players on Torrent who appeared high in the sky, fixes friends who stayed invisible after GO TO, and gives the column of light over a friend a new look.
 
@@ -87,7 +113,7 @@ This update fixes players on Torrent who appeared high in the sky, fixes friends
 
 ## v0.0.28
 
-November 24, 2026. All players must update.
+November 24, 2026.
 
 This update gives the whole party each item that one player finds, adds crafting with the materials in the party chest and NPC invaders for the party, and fixes sessions that broke, boss items, messages about friends and the path to a friend.
 
@@ -185,7 +211,7 @@ This update gives the whole party each item that one player finds, adds crafting
 
 ## v0.0.27
 
-November 22, 2026. All players must update.
+November 22, 2026.
 
 This update adds a path to a friend, a fight view for players who die in a boss fight, messages about friends, missed NPC lines for the whole party, settings for enemy scaling, and a settings page in the launcher and in the game.
 
@@ -281,7 +307,7 @@ This update adds a path to a friend, a fight view for players who die in a boss 
 
 ## v0.0.26
 
-November 21, 2026. All players must update.
+November 21, 2026.
 
 This update fixes the graces of a guest after a trip to Roundtable Hold, a boss that kept fighting after the whole party died, map fragments, items that a player got twice and the place where a guest joins again.
 
@@ -324,7 +350,7 @@ This update fixes the graces of a guest after a trip to Roundtable Hold, a boss 
 
 ## v0.0.25
 
-November 19, 2026. All players should update.
+November 19, 2026.
 
 This update fixes how a player sees the other players in the world and on the map. This update also adds a What's new link and an Uninstall link to the launcher.
 
@@ -354,7 +380,7 @@ This update fixes how a player sees the other players in the world and on the ma
 
 ## v0.0.24
 
-November 18, 2026. All players must update.
+November 18, 2026.
 
 This update adds shared quest progress, a shop stock for each player, and a new rule for resting.
 
@@ -390,7 +416,7 @@ This update adds shared quest progress, a shop stock for each player, and a new 
 
 ## v0.0.23
 
-November 18, 2026. All players must update.
+November 18, 2026.
 
 This update makes an Evergaol fight a fight for the whole party. This update also fixes problems when a guest cannot join.
 
@@ -424,7 +450,7 @@ This update makes an Evergaol fight a fight for the whole party. This update als
 
 ## v0.0.22
 
-November 18, 2026. All players must update.
+November 18, 2026.
 
 This update fixes problems with bosses, guests, merchants, fast travel and the party chest.
 
@@ -511,7 +537,7 @@ November 17, 2026.
 
 ## v0.0.18
 
-November 17, 2026. All players must update.
+November 17, 2026.
 
 ### New features
 
